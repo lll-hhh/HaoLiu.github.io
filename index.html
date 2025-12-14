@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Liu Hao | 个人主页</title>
+  <meta name="description" content="Liu Hao 的个人主页：关于我、技术栈、项目与联系方式。" />
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.6; margin: 0; }
+    header, main, footer { max-width: 900px; margin: 0 auto; padding: 24px; }
+    header { border-bottom: 1px solid rgba(127,127,127,.25); }
+    h1 { margin: 0 0 8px 0; font-size: 28px; }
+    .sub { margin: 0; opacity: .8; }
+    section { margin: 28px 0; }
+    h2 { font-size: 18px; margin: 0 0 10px 0; }
+    ul { margin: 8px 0 0 18px; padding: 0; }
+    a { color: inherit; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 720px) { .grid { grid-template-columns: 1fr 1fr; } }
+    .card { border: 1px solid rgba(127,127,127,.25); border-radius: 10px; padding: 14px; }
+    footer { border-top: 1px solid rgba(127,127,127,.25); opacity: .8; font-size: 14px; }
+    .pill { display: inline-block; padding: 2px 10px; border: 1px solid rgba(127,127,127,.35); border-radius: 999px; margin: 6px 6px 0 0; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Liu Hao</h1>
+    <p class="sub">Hello World！✨This is lll-hhh✨</p>
+    <p class="sub">中南大学（CSU）计算机学院 · 计算机科学大三在读</p>
+    <p class="sub"><a href="https://www.csu.edu.cn/" target="_blank" rel="noreferrer">https://www.csu.edu.cn/</a></p>
+  </header>
+
+  <main>
+    <section>
+      <h2>✨ 关于我 | About Me</h2>
+      <ul>
+        <li>🚀 计算机科学大三在读</li>
+        <li>⭐ 中南大学计算机学院</li>
+        <li>🎁 MBTI：ENTJ</li>
+        <li>🎯 目标：保研 TOP，上岸大厂</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>💻 技术栈 | Tech Stack</h2>
+      <div class="grid">
+        <div class="card">
+          <div><strong>🤖 AI & 机器学习</strong></div>
+          <div>
+            <span class="pill">机器学习</span>
+            <span class="pill">深度学习</span>
+            <span class="pill">数据分析</span>
+            <span class="pill">Python</span>
+          </div>
+        </div>
+        <div class="card">
+          <div><strong>🛠️ 开发工具</strong></div>
+          <div>
+            <span class="pill">Git</span>
+            <span class="pill">Linux</span>
+            <span class="pill">VS Code</span>
+            <span class="pill">Docker</span>
+          </div>
+        </div>
+      </div>
+      <p class="sub" style="margin-top:10px;">注：已按你的要求移除「🌱 C++ 后端」相关内容。</p>
+    </section>
+
+    <section>
+      <h2>🚀 重点项目 | Featured Projects</h2>
+      <ul>
+        <li><a href="https://github.com/lll-hhh/Exam_System" target="_blank" rel="noreferrer">Exam_System</a>（Java）</li>
+        <li><a href="https://github.com/lll-hhh/LuoYi_System" target="_blank" rel="noreferrer">LuoYi_System</a>（Java）</li>
+        <li><a href="https://github.com/lll-hhh/rust_rcore" target="_blank" rel="noreferrer">rust_rcore</a></li>
+        <li><a href="https://github.com/KBchulan/Boxshin" target="_blank" rel="noreferrer">KBchulan/Boxshin</a>（EasyX 关卡游戏）</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🌐 社交媒体 | Social Media</h2>
+      <ul>
+        <li>📫 邮箱：<a href="mailto:lhjsygdhr004815@gmail.com">lhjsygdhr004815@gmail.com</a></li>
+        <li>📱 QQ：3212944715</li>
+        <li>GitHub：<a href="https://github.com/lll-hhh" target="_blank" rel="noreferrer">https://github.com/lll-hhh</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="y"></span> Liu Hao. Hosted on GitHub Pages.</div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = String(new Date().getFullYear());
+  </script>
+</body>
+</html>
